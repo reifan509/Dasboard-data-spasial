@@ -1,0 +1,27 @@
+# Backend (Spring Boot / Maven / Gradle)
+backend/target/
+backend/build/
+backend/.gradle/
+backend/*.jar
+backend/*.war
+backend/src/main/resources/application-local.properties
+backend/src/main/resources/application.properties
+
+# Frontend (Angular / Node)
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/npm-debug.log*
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE & OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
